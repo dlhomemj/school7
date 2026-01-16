@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김미진 선생님과 함께하는 디지털 도서관</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <i class="fa-solid fa-school"></i>
+                <span>디지털 도서관</span>
+            </div>
+            <div class="welcome-msg">
+                <i class="fa-solid fa-chalkboard-user"></i> 김미진 선생님과 함께하는 학습 공간
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>김미진 선생님과 함께하는<br>스마트 디지털 도서관</h1>
+            <p>교과 학습 성취 기준에 맞춘 다양한 학습 자료를 쉽고 빠르게 찾아보세요.</p>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-container">
+            <form class="search-form" onsubmit="event.preventDefault();">
+                <div class="search-main">
+                    <div class="search-input-wrapper">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" class="search-input" placeholder="학습 주제, 성취 기준 코드(예: 6국01-05) 또는 키워드 검색...">
+                    </div>
+                    <button type="submit" class="search-btn">검색하기</button>
+                </div>
+                
+                <div class="search-filters">
+                    <div class="filter-group">
+                        <select class="filter-select">
+                            <option value="">모든 과목</option>
+                            <option value="korean">국어 (Korean)</option>
+                            <option value="social">사회 (Social Studies)</option>
+                            <option value="science">과학 (Science)</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <select class="filter-select">
+                            <option value="">모든 자료 유형</option>
+                            <option value="video">동영상</option>
+                            <option value="interactive">인터랙티브/체험</option>
+                            <option value="text">문서/기타</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <select class="filter-select">
+                            <option value="">학년 선택</option>
+                            <option value="6">6학년</option>
+                        </select>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+        <!-- Results Preview (Static examples from TTL data) -->
+        <section class="results-preview">
+            <!-- Item 1: Korean -->
+            <article class="result-card">
+                <span class="card-tag">국어 6국01-05</span>
+                <h3 class="card-title">효과적인 발표를 위한 시각 자료 활용법</h3>
+                <p class="card-desc">자료를 선별하여 핵심 정보를 중심으로 내용을 구성하고 매체를 활용하여 발표하는 방법을 배웁니다.</p>
+                <div class="card-footer">
+                    <span class="resource-type"><i class="fa-brands fa-youtube"></i> 동영상 자료</span>
+                    <a href="#" class="action-btn">학습하기 &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Item 2: Social Studies -->
+            <article class="result-card">
+                <span class="card-tag">사회 6사04-01</span>
+                <h3 class="card-title">선사시대 디지털 체험</h3>
+                <p class="card-desc">국립중앙박물관 어린이박물관과 함께 선사 시대와 고조선의 유적과 유물을 가상으로 체험합니다.</p>
+                <div class="card-footer">
+                    <span class="resource-type"><i class="fa-solid fa-landmark"></i> 체험/활동</span>
+                    <a href="#" class="action-btn">학습하기 &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Item 3: Science -->
+            <article class="result-card">
+                <span class="card-tag">과학 6과02-02</span>
+                <h3 class="card-title">빛의 굴절과 반사 가상 실험실</h3>
+                <p class="card-desc">빛이 나아가는 현상을 관찰하고 직접 조절해보며 직진, 반사, 굴절하는 성질을 탐구합니다.</p>
+                <div class="card-footer">
+                    <span class="resource-type"><i class="fa-solid fa-flask"></i> 시뮬레이션</span>
+                    <a href="#" class="action-btn">학습하기 &rarr;</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 경남교육청 디지털 도서관. All rights reserved.</p>
+    </footer>
+</body>
+</html>

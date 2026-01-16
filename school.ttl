@@ -1,0 +1,79 @@
+@prefix ex: <http://example.org/edu/> .
+@prefix schema: <http://schema.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+### --- 국어 (Korean Language) --- ###
+
+ex:K60105 a ex:AchievementStandard ;
+    ex:code "6국01-05" ;
+    ex:description "자료를 선별하여 핵심 정보를 중심으로 내용을 구성하고 매체를 활용하여 발표한다." ;
+    ex:hasResource ex:Res_K_Presentation .
+
+ex:Res_K_Presentation a schema:VideoObject ;
+    schema:name "효과적인 발표를 위한 시각 자료 활용법" ;
+    schema:url "https://www.youtube.com/watch?v=presentation_tips_elementary" ;
+    schema:learningLevel "Elementary 6th" .
+
+ex:K60107 a ex:AchievementStandard ;
+    ex:code "6국01-07" ;
+    ex:description "절차와 규칙을 지키고 타당한 이유와 근거를 제시하며 토론한다." ;
+    ex:hasResource ex:Res_K_Debate .
+
+ex:Res_K_Debate a schema:CreativeWork ;
+    schema:name "초등 토론 왕: 찬반 토론의 절차" ;
+    schema:publisher "에듀넷 티-클리어" ;
+    schema:url "https://www.edunet.net/nview.do?cid=789012" .
+
+
+### --- 사회 (Social Studies) --- ###
+
+ex:S60401 a ex:AchievementStandard ;
+    ex:code "6사04-01" ;
+    ex:description "선사 시대와 고조선의 유적과 유물을 활용하여 당시 사람들의 생활을 추론한다." ;
+    ex:hasResource ex:Res_S_Prehistoric .
+
+ex:Res_S_Prehistoric a schema:VisualArtwork ;
+    schema:name "국립중앙박물관 어린이박물관: 선사시대 디지털 체험" ;
+    schema:url "https://www.museum.go.kr/site/child/home" ;
+    schema:comment "석기 시대 유물 가상 감상 자료" .
+
+ex:S60802 a ex:AchievementStandard ;
+    ex:code "6사08-02" ;
+    ex:description "민주 국가에서 국회, 행정부, 법원이 하는 일에 대해 이해하고, 각 국가기관의 권력을 분립하는 이유를 탐색한다." ;
+    ex:hasResource ex:Res_S_ThreePowers .
+
+ex:Res_S_ThreePowers a schema:VideoObject ;
+    schema:name "3분만에 이해하는 삼권분립 (국회, 정부, 법원)" ;
+    schema:url "https://www.youtube.com/watch?v=3powers_for_kids" .
+
+
+### --- 과학 (Science) --- ###
+
+ex:S60101 a ex:AchievementStandard ;
+    ex:code "6과01-01" ;
+    ex:description "지층의 특징을 알고, 지층의 형성 과정을 모형으로 표현할 수 있다." ;
+    ex:hasResource ex:Res_Sc_Strata .
+
+ex:Res_Sc_Strata a schema:VideoObject ;
+    schema:name "퇴적암이 쌓이는 과정 실험 영상" ;
+    schema:url "https://media.edunet.net/view.do?cid=sc_strata_01" .
+
+ex:S60202 a ex:AchievementStandard ;
+    ex:code "6과02-02" ;
+    ex:description "빛이 나아가는 현상을 관찰하여 빛이 직진, 반사, 굴절하는 성질이 있음을 말할 수 있다." ;
+    ex:hasResource ex:Res_Sc_Light .
+
+ex:Res_Sc_Light a schema:InteractiveResource ;
+    schema:name "빛의 굴절과 반사 가상 실험실" ;
+    schema:url "https://phet.colorado.edu/ko/simulations/bending-light" ;
+    schema:description "빛의 나아감을 직접 조절해보는 시뮬레이션" .
+
+ex:S60401_Sc a ex:AchievementStandard ;
+    ex:code "6과04-01" ;
+    ex:description "뼈와 근육의 생김새를 관찰하고 모형을 만들어 몸이 움직이는 원리를 설명할 수 있다." ;
+    ex:hasResource ex:Res_Sc_Muscle .
+
+ex:Res_Sc_Muscle a schema:VideoObject ;
+    schema:name "우리 몸의 움직임: 뼈와 근육의 상호작용" ;
+    schema:url "https://www.scienceall.com/human_body_muscle" .
